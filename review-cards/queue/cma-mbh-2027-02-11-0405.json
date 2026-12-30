@@ -1,0 +1,17 @@
+{
+  "property": "Mose Beer House",
+  "specs": "Grand Victorian · 4 BR · 4 BA · Sleeps 8",
+  "dates": "Thu Feb 11 – Sun Feb 14",
+  "nights": 3,
+  "checked": "Dec 30, 2026 · 4:05 AM CST",
+  "panels": [
+    {"platform": "vrbo", "our_price": 1416, "comps": [["Historic Home Near Downtown", 1531]]}
+  ],
+  "direct_line": "BOOK DIRECT: $1,220 BEFORE TAX  ·  $196 LESS THAN VRBO",
+  "cta": "BOOK DIRECT · SAVE MORE",
+  "url": "go.regaliabnb.com/mbh",
+  "out": "review-cards/cma-mbh-2027-02-11-0405.png",
+  "seed": "mbh-2027-02-11",
+  "scheme": "wine",
+  "theme": 2
+}
