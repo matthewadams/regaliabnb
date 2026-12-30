@@ -203,7 +203,9 @@ def make_cma_card(data, out, seed=None, scheme=None):
     url = data.get("url", "")
     ptop = (626 if two else 632) - (28 if url else 0)   # lift block when a URL line is added
     if two:
-        d.line([(cx, ptop + 4), (cx, ptop + 210)], fill=blend(acc, bg, .3), width=1)
+        # divider stops above the direct line when per-panel savings are hidden
+        d.line([(cx, ptop + 4), (cx, ptop + (210 if show_sav else 176))],
+               fill=blend(acc, bg, .3), width=1)
         draw_panel(d, int(W * 0.28), ptop, panels[0], th, s, show_sav)
         draw_panel(d, int(W * 0.72), ptop, panels[1], th, s, show_sav)
     else:
@@ -214,7 +216,7 @@ def make_cma_card(data, out, seed=None, scheme=None):
         foot_y, cta_y = (852, 914) if url else (866, 936)
     else:
         pb = ptop + 182
-        y = pb + 12
+        y = pb + (22 if two else 12)   # extra air under the 2-up panels
         if dl:
             dsz = fit(d, dl, th["label"], W - 2 * (m + 26), 25, 15, 1)
             draw_tracked(d, (cx, y), dl, fnt(th["label"], dsz), ink, 1, "c")
